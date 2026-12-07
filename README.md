@@ -1,4 +1,4 @@
-## Updated on 2026.11.04
+## Updated on 2026.12.07
 
 <details>
   <summary>Table of Contents</summary>
@@ -16,12 +16,60 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-23**|**All-in-one Spintronic Sensory Neurons for Magnetic Edge Intelligence**|Jiajia Jian et.al.|[2611.30740v1](http://arxiv.org/abs/2611.30740v1)|null|
+|**2026-12-02**|**Magnon high harmonics driven by nonlinearities of spin torque from phonon-mediated crossing of many-body energy levels of bright and dark excitons**|Jalil Varela-Manjarres et.al.|[2611.26589v2](http://arxiv.org/abs/2611.26589v2)|null|
+|**2026-11-15**|**State Diagram of Dual-Free-Layer Perpendicular Magnetic Tunnel Junctions for Artificial Spiking Neurons**|Arthur Courberand et.al.|[2611.19727v1](http://arxiv.org/abs/2611.19727v1)|null|
+|**2026-11-12**|**Tailored magnetic domain-wall ratchet effects through density gradients in triangular-hole arrays**|Julia Herrero-Albillos et.al.|[2611.16735v1](http://arxiv.org/abs/2611.16735v1)|null|
+|**2026-11-11**|**Directed Domain Wall Motion by Radio-Frequency Currents**|Lukas Fischer et.al.|[2611.15305v1](http://arxiv.org/abs/2611.15305v1)|null|
+|**2026-11-05**|**Synaptic Multi-Weight Wafer-Scale Domain Wall Magnetic Tunnel Junctions Driven by Spin Orbit Torque**|Nicholas Zogbi et.al.|[2611.08405v1](http://arxiv.org/abs/2611.08405v1)|null|
+|**2026-10-29**|**Non-Volatile Memory Devices for Neuromorphic Computing**|Debasis Das et.al.|[2610.39625v1](http://arxiv.org/abs/2610.39625v1)|null|
+|**2026-10-27**|**Spin-Orbit-Torque-Driven Recurrent Motion of Synthetic Antiferromagnetic Skyrmions for Magnetic Clocking**|Sayan Mathur et.al.|[2610.37014v1](http://arxiv.org/abs/2610.37014v1)|null|
+|**2026-10-26**|**High-Q, high-power spin Hall nano-oscillators with thick NiFe layers enabled by SiC substrates**|Maha Khademi et.al.|[2610.35245v1](http://arxiv.org/abs/2610.35245v1)|null|
+|**2026-10-15**|**Indirect Control of Buried CoB Spin Textures via C$_{60}$-Induced Modification of Ir Spin-Orbit Coupling**|Colin Kirkbride et.al.|[2610.21704v1](http://arxiv.org/abs/2610.21704v1)|null|
+|**2026-10-12**|**Engineering Ferroelectric Phases in BaTiO$_3$ Films via Buffer-Layer Induced Misfit Strain Reversal**|A. S. Mikheykin et.al.|[2610.16766v1](http://arxiv.org/abs/2610.16766v1)|null|
+|**2026-09-14**|**Beyond binary at submicron dimensions: crossed-ellipse MTJ free layers as multi-state cells for spintronic crossbars**|Arup Ghosh et.al.|[2609.15619v1](http://arxiv.org/abs/2609.15619v1)|null|
+|**2026-09-09**|**Reconfigurable field-free spin Hall nano-oscillators enabled by crystallographic anisotropy in epitaxial Co/Pt**|Jong-Guk Choi et.al.|[2609.10131v1](http://arxiv.org/abs/2609.10131v1)|null|
+|**2026-07-22**|**Exploring Multifunctionality in MgO-Based Magnetic Tunnel Junctions with Coexisting Magnetoresistance and Memristive Properties**|Alejandro Schulman et.al.|[2607.20040v1](http://arxiv.org/abs/2607.20040v1)|null|
+|**2026-06-25**|**3D Imaging of Complex Skyrmion and Hopf Topologies in an Extended Sample**|I. Binnie et.al.|[2606.27365v1](http://arxiv.org/abs/2606.27365v1)|null|
+|**2026-06-25**|**One-shot prediction of noise-induced bifurcations with reservoir computing**|Nozomi Akashi et.al.|[2606.26727v1](http://arxiv.org/abs/2606.26727v1)|null|
+|**2026-06-22**|**Hopf bifurcation and stochastic spiking in an antiferromagnetic FitzHugh--Nagumo normal form**|D. Maroulakos et.al.|[2606.23423v1](http://arxiv.org/abs/2606.23423v1)|null|
+|**2026-08-01**|**Spintronic Neuromorphic Hardware Using Domain Wall-Based Neurons and Quantized Synapses**|Sakshi Kiran Bandekar et.al.|[2605.22625v2](http://arxiv.org/abs/2605.22625v2)|null|
+|**2026-10-27**|**Remotely programming the weights of a spintronic neural network by a radiofrequency broadcast signal**|M. Menshawy et.al.|[2604.24561v5](http://arxiv.org/abs/2604.24561v5)|null|
+|**2026-09-17**|**NeuroPDE+: A Scalable Neuromorphic PDE Accelerator Based on Spintronic and Ferroelectric Devices**|Siqing Fu et.al.|[2603.28042v3](http://arxiv.org/abs/2603.28042v3)|null|
+|**2026-03-04**|**Trainable Neuromorphic Spintronic Hardware Via Analog Finite-Difference Gradient Methods**|Catarina Pereira et.al.|[2603.03947v1](http://arxiv.org/abs/2603.03947v1)|null|
+|**2026-05-10**|**Non-Volatile Vortex MTJs with Opto-Electrical and Spin-Diode Nonlinearities as Multifunctional Neuromorphic Platforms**|Felix Oberbauer et.al.|[2603.02734v2](http://arxiv.org/abs/2603.02734v2)|null|
+|**2026-02-27**|**Nanoelectronics with Two Dimensional Magnets**|Bing Zhao et.al.|[2602.24046v1](http://arxiv.org/abs/2602.24046v1)|null|
+|**2026-02-22**|**Artificial Neural Network (ANN) -- Oscillatory Neural Network (ONN) Hybrid System Using Domain-Wall Synapse Devices and Nano-Constriction Spin Hall Nano Oscillators**|Raman Hissariya et.al.|[2602.19226v1](http://arxiv.org/abs/2602.19226v1)|null|
+|**2026-07-23**|**Toward Polyoxometalate Nanoelectronics**|Dominique Vuillaume et.al.|[2602.03512v3](http://arxiv.org/abs/2602.03512v3)|null|
+|**2026-02-02**|**Spin splitting torque enabled artificial neuron with self-reset via synthetic antiferromagnetic coupling**|Badsha Sekh et.al.|[2602.01874v1](http://arxiv.org/abs/2602.01874v1)|null|
+|**2026-01-25**|**RKKY-like interactions between two magnetic skyrmions**|Xuchong Hu et.al.|[2601.17727v1](http://arxiv.org/abs/2601.17727v1)|null|
+|**2026-01-13**|**Dynamical stability by spin transfer in nearly isotropic magnets**|Hidekazu Kurebayashi et.al.|[2601.08738v1](http://arxiv.org/abs/2601.08738v1)|null|
+|**2026-01-04**|**Image Synthesis Using Spintronic Deep Convolutional Generative Adversarial Network**|Saumya Gupta et.al.|[2601.01441v1](http://arxiv.org/abs/2601.01441v1)|null|
+|**2025-12-29**|**Mesoporous Thin Films as Nanoreactors for Complex Oxide Nanoparticle-based Devices**|S. Passanante et.al.|[2512.23820v1](http://arxiv.org/abs/2512.23820v1)|null|
+|**2025-12-26**|**Electrically induced ferromagnetism in an irradiated complex oxide**|Nareg Ghazikhanian et.al.|[2512.21875v1](http://arxiv.org/abs/2512.21875v1)|null|
+|**2025-12-11**|**Electric-Field-Controlled Altermagnetic Transition for Neuromorphic Computing**|Zhiyuan Duan et.al.|[2512.10405v1](http://arxiv.org/abs/2512.10405v1)|null|
+|**2025-12-08**|**Spin-Texture Spin-valve with a van der Waals Magnet**|Bing Zhao et.al.|[2512.07559v1](http://arxiv.org/abs/2512.07559v1)|null|
+|**2025-12-07**|**Full Electrical Switching of a Freestanding Ferrimagnetic Metal for Energy-Efficient Bipolar Neuromorphic Computing**|Li Liu et.al.|[2512.06669v1](http://arxiv.org/abs/2512.06669v1)|null|
+|**2025-12-06**|**Phase-Factor-Controlled Surface Spirals in the Magnetic Conical Phase: The Role of In-Plane Directionality**|Haijun Zhao et.al.|[2512.06465v1](http://arxiv.org/abs/2512.06465v1)|null|
+|**2025-12-04**|**Engineered Inclined Energy Landscapes Enabling Free Flow of Magnetic Microstructures for Artificial Neuron Applications**|Anmol Sharma et.al.|[2512.05020v1](http://arxiv.org/abs/2512.05020v1)|null|
+|**2025-12-03**|**Widefield Quantum Sensor for Vector Magnetic Field Imaging of Micromagnetic Structures**|Orlando D. Cunha et.al.|[2512.03748v1](http://arxiv.org/abs/2512.03748v1)|null|
+|**2025-11-18**|**Spin-quenching in molecule-transition-metal-dichalcogenide heterostructure through inverse proximity effect**|Swagata Acharya et.al.|[2511.14968v1](http://arxiv.org/abs/2511.14968v1)|null|
+|**2025-11-06**|**Experimental Study of a Vortex Spin-Torque Oscillator in an MTJ with a Vortex Polarizer**|Maksim Stebliy et.al.|[2511.04761v1](http://arxiv.org/abs/2511.04761v1)|null|
+|**2026-02-09**|**Large spin signal and spin rectification in folded-bilayer graphene**|Md. Anamul Hoque et.al.|[2511.01627v2](http://arxiv.org/abs/2511.01627v2)|null|
+|**2025-10-27**|**Magnetic-field controlled organic spintronic memristor for neural network computation**|Tongxin Chen et.al.|[2510.23542v1](http://arxiv.org/abs/2510.23542v1)|null|
+|**2025-10-07**|**Field Free Spin-Orbit Torque Controlled Synapse and Stochastic Neuron Devices for Spintronic Boltzmann Neural Networks**|Aijaz H. Lone et.al.|[2510.05616v1](http://arxiv.org/abs/2510.05616v1)|null|
+|**2025-09-15**|**Mutual synchronization of two asymmetric-nano-constriction-based spin-Hall nano-oscillators**|Roman V. Ovcharov et.al.|[2509.12113v1](http://arxiv.org/abs/2509.12113v1)|null|
+|**2026-11-04**|**Lifetime of bimerons and antibimerons in two-dimensional magnets**|Moritz A. Goerzen et.al.|[2509.09344v3](http://arxiv.org/abs/2509.09344v3)|null|
+|**2025-09-08**|**Ultrathin oxide freestanding membranes with large-scale continuity and structural perfection**|Yuhao Hong et.al.|[2509.07176v1](http://arxiv.org/abs/2509.07176v1)|null|
+|**2025-08-28**|**Room temperature giant magnetoresistance detection of spin hall nano-oscillator dynamics in synthetic antiferromagnetic Spin-Valve**|Chunhao Li et.al.|[2508.18770v2](http://arxiv.org/abs/2508.18770v2)|null|
+|**2025-12-06**|**Reconfiguration of a Magnetic Tunnel Junction as a Way to Turn It into a Field-Free Vortex Oscillator**|Maksim Stebliy et.al.|[2508.10739v2](http://arxiv.org/abs/2508.10739v2)|null|
 |**2025-07-07**|**NeuroPDE: A Neuromorphic PDE Solver Based on Spintronic and Ferroelectric Devices**|Siqing Fu et.al.|[2507.04677v1](http://arxiv.org/abs/2507.04677v1)|null|
 |**2025-07-16**|**Future prospect of anisotropic 2D tin sulfide (SnS) for emerging electronic and quantum device applications**|Abdus Salam Sarkar et.al.|[2506.19124v2](http://arxiv.org/abs/2506.19124v2)|null|
-|**2025-06-06**|**Curvature induced modifications of chirality and magnetic configuration in perpendicular magnetized films**|David Raftrey et.al.|[2506.05938v1](http://arxiv.org/abs/2506.05938v1)|null|
+|**2025-08-05**|**Curvature induced modifications of chirality and magnetic configuration in perpendicular magnetized films**|David Raftrey et.al.|[2506.05938v2](http://arxiv.org/abs/2506.05938v2)|null|
 |**2025-05-17**|**Semiconductor quantum well magnetic memory using confinement from proximity exchange fields for high magnetoresistances in a field-effect transistor**|William S. Rogers et.al.|[2505.11767v1](http://arxiv.org/abs/2505.11767v1)|null|
-|**2025-05-12**|**Beyond the Octupole Approximation in Non-Collinear Antiferromagnetic Thin Films**|Freya Johnson et.al.|[2505.07489v1](http://arxiv.org/abs/2505.07489v1)|null|
+|**2025-08-11**|**Navigating Chiral Spin Architectures in Non-Collinear Antiferromagnetic Thin Films**|Freya Johnson et.al.|[2505.07489v2](http://arxiv.org/abs/2505.07489v2)|null|
 |**2025-05-09**|**What Is Next for LLMs? Next-Generation AI Computing Hardware Using Photonic Chips**|Renjie Li et.al.|[2505.05794v1](http://arxiv.org/abs/2505.05794v1)|null|
+|**2026-10-21**|**Plasmonic Metasurfaces for Magnetic Skyrmion Control via the Inverse Faraday Effect**|Xingyu Yang et.al.|[2503.23800v4](http://arxiv.org/abs/2503.23800v4)|null|
 |**2025-05-18**|**A Physics-Based Circuit Model for Magnetic Tunnel Junctions**|Steven Louis et.al.|[2503.20813v3](http://arxiv.org/abs/2503.20813v3)|null|
 |**2025-03-13**|**2D Spintronics for Neuromorphic Computing with Scalability and Energy Efficiency**|Douglas Z. Plummer et.al.|[2503.17376v1](http://arxiv.org/abs/2503.17376v1)|null|
 |**2025-01-31**|**Novel Magnetic Materials for Spintronic Device Technology**|A. Sud et.al.|[2501.19087v1](http://arxiv.org/abs/2501.19087v1)|null|
@@ -49,7 +97,7 @@
 |**2024-05-23**|**Domain Wall Magnetic Tunnel Junction Reliable Integrate and Fire Neuron**|Can Cui1 et.al.|[2405.14851v1](http://arxiv.org/abs/2405.14851v1)|null|
 |**2024-05-08**|**2D ferroelectrics and ferroelectrics with 2D: materials and device prospects**|Chloe Leblanc et.al.|[2405.05432v1](http://arxiv.org/abs/2405.05432v1)|null|
 |**2024-05-03**|**Altermagnetism imaged and controlled down to the nanoscale**|O. J. Amin et.al.|[2405.02409v1](http://arxiv.org/abs/2405.02409v1)|null|
-|**2025-02-07**|**Spin-NeuroMem: A Low-Power Neuromorphic Associative Memory Design Based on Spintronic Devices**|Siqing Fu et.al.|[2404.02463v2](http://arxiv.org/abs/2404.02463v2)|null|
+|**2025-09-20**|**Spin-NeuroMem: A Low-Power Neuromorphic Associative Memory Design Based on Spintronic Devices**|Siqing Fu et.al.|[2404.02463v4](http://arxiv.org/abs/2404.02463v4)|null|
 |**2024-03-20**|**Ultrahigh Frequency and Multi-channel Output in Skyrmion Based Nano-oscillator**|Abhishek Sharma et.al.|[2403.13478v1](http://arxiv.org/abs/2403.13478v1)|null|
 |**2024-03-19**|**Interlayer Dzyaloshinskii-Moriya interaction in synthetic ferrimagnets**|Shen Li et.al.|[2403.12642v1](http://arxiv.org/abs/2403.12642v1)|null|
 |**2024-02-06**|**Magnetic Field Gated and Current Controlled Spintronic Mem-transistor Neuron -based Spiking Neural Networks**|Aijaz H. Lone et.al.|[2402.03767v1](http://arxiv.org/abs/2402.03767v1)|null|
@@ -123,12 +171,31 @@
 |**2020-10-23**|**Recent Progress on Electrical Excitation and Manipulation of Spin-Waves in Spin Hall Nano-Oscillators**|Liyuan Li et.al.|[2006.09737v2](http://arxiv.org/abs/2006.09737v2)|null|
 |**2020-06-03**|**Giant voltage control of spin Hall nano-oscillator damping**|Himanshu Fulara et.al.|[2006.02151v1](http://arxiv.org/abs/2006.02151v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261104>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261207>back to top</a>)</p>
 
 ## Spintronics - Circuit
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-04**|**SAAM: Spintronic Adaptive Approximate Memory**|Abdolah Amirany et.al.|[2612.07747v1](http://arxiv.org/abs/2612.07747v1)|null|
+|**2026-11-20**|**Voltage-Controlled Dielectric Cavity Magnonics in Epitaxial Fe Films on SrTiO3 Single Crystal Substrates**|Stijn Reniers et.al.|[2611.27837v1](http://arxiv.org/abs/2611.27837v1)|null|
+|**2026-10-30**|**Fabry-Pérot Cavity formed by Magnonic waveguide using holes and notches**|Rajesh Kumar et.al.|[2611.00178v1](http://arxiv.org/abs/2611.00178v1)|null|
+|**2026-10-29**|**Electric field control of anisotropic spin traffic between spin-filtering and magnon-scattering in a layered antiferromagnet**|Mohamed Soliman et.al.|[2610.40423v1](http://arxiv.org/abs/2610.40423v1)|null|
+|**2026-10-29**|**Computing with Coupled Oscillator Networks: Optimization, Memory, and Modern AI Primitives**|Ahmed Allibhoy et.al.|[2610.39703v1](http://arxiv.org/abs/2610.39703v1)|null|
+|**2026-10-29**|**Non-Volatile Memory Devices for Neuromorphic Computing**|Debasis Das et.al.|[2610.39625v1](http://arxiv.org/abs/2610.39625v1)|null|
+|**2026-10-26**|**Spin Rectification in Series and Parallel Networks of Ferromagnets**|Md. Majibul Haque Babu et.al.|[2610.36213v1](http://arxiv.org/abs/2610.36213v1)|null|
+|**2026-09-05**|**Rapid and high-sensitive NV-based microwave field imaging via digital lock-in amplification for on-chip microstrip diagnostics**|Zijin Fu et.al.|[2609.05886v1](http://arxiv.org/abs/2609.05886v1)|null|
+|**2026-08-12**|**Spin Vector Control for Heisenberg-Inspired Probabilistic Computing**|Yuanqiu Tan et.al.|[2608.12568v1](http://arxiv.org/abs/2608.12568v1)|null|
+|**2026-07-22**|**Exploring Multifunctionality in MgO-Based Magnetic Tunnel Junctions with Coexisting Magnetoresistance and Memristive Properties**|Alejandro Schulman et.al.|[2607.20040v1](http://arxiv.org/abs/2607.20040v1)|null|
+|**2026-01-16**|**Skyrmion Quantum Diode Prototype: Bridging Micromagnetic Simulations and Quantum Models**|Haowen Yang et.al.|[2601.11341v1](http://arxiv.org/abs/2601.11341v1)|null|
+|**2025-12-16**|**Roadmap: 2D Materials for Quantum Technologies**|Qimin Yan et.al.|[2512.14973v1](http://arxiv.org/abs/2512.14973v1)|null|
+|**2025-12-08**|**Spin-Texture Spin-valve with a van der Waals Magnet**|Bing Zhao et.al.|[2512.07559v1](http://arxiv.org/abs/2512.07559v1)|null|
+|**2025-11-26**|**Ultrafast propagation of magnon-polaritons**|Ondřej Wojewoda et.al.|[2511.13636v2](http://arxiv.org/abs/2511.13636v2)|null|
+|**2026-10-09**|**Demonstration of on-chip all-optical switching of magnetization in integrated photonics**|Pingzhi Li et.al.|[2511.02440v2](http://arxiv.org/abs/2511.02440v2)|null|
+|**2025-11-03**|**Intertwined Hyperferroelectricity, Tunable Multiple Topological Phases and Giant Rashba Effect in Wurtzite LiZnAs**|Saurav Patel et.al.|[2511.01370v1](http://arxiv.org/abs/2511.01370v1)|null|
+|**2026-02-22**|**HPC-Driven Modeling with ML-Based Surrogates for Magnon-Photon Dynamics in Hybrid Quantum Systems**|Jialin Song et.al.|[2510.22221v3](http://arxiv.org/abs/2510.22221v3)|null|
+|**2025-10-06**|**Hybrid magnonic spintronic system for tunable broadband signal filtering and microwave generation**|A. Koujok et.al.|[2510.04976v1](http://arxiv.org/abs/2510.04976v1)|null|
+|**2025-07-30**|**Digital Quantum Simulation of Spin Transport**|Yi-Ting Lee et.al.|[2507.22846v1](http://arxiv.org/abs/2507.22846v1)|null|
 |**2025-06-29**|**Superconducting exchange coupling driven bistable and absolute switching**|Sonam Bhakat et.al.|[2506.23109v1](http://arxiv.org/abs/2506.23109v1)|null|
 |**2025-05-17**|**Semiconductor quantum well magnetic memory using confinement from proximity exchange fields for high magnetoresistances in a field-effect transistor**|William S. Rogers et.al.|[2505.11767v1](http://arxiv.org/abs/2505.11767v1)|null|
 |**2025-05-09**|**What Is Next for LLMs? Next-Generation AI Computing Hardware Using Photonic Chips**|Renjie Li et.al.|[2505.05794v1](http://arxiv.org/abs/2505.05794v1)|null|
@@ -156,7 +223,7 @@
 |**2024-10-29**|**An antiferromagnetic diode effect in even-layered MnBi2Te4**|Anyuan Gao et.al.|[2406.16771v2](http://arxiv.org/abs/2406.16771v2)|null|
 |**2024-09-10**|**Connecting physics to systems with modular spin-circuits**|Kemal Selcuk et.al.|[2404.19345v2](http://arxiv.org/abs/2404.19345v2)|null|
 |**2024-04-25**|**Complete Boolean Algebra for Memristive and Spintronic Asymmetric Basis Logic Functions**|Vaibhav Vyas et.al.|[2404.17068v1](http://arxiv.org/abs/2404.17068v1)|null|
-|**2025-02-07**|**Spin-NeuroMem: A Low-Power Neuromorphic Associative Memory Design Based on Spintronic Devices**|Siqing Fu et.al.|[2404.02463v2](http://arxiv.org/abs/2404.02463v2)|null|
+|**2025-09-20**|**Spin-NeuroMem: A Low-Power Neuromorphic Associative Memory Design Based on Spintronic Devices**|Siqing Fu et.al.|[2404.02463v4](http://arxiv.org/abs/2404.02463v4)|null|
 |**2024-01-18**|**Spintronic logic: from transducers to logic gates and circuits**|Christoph Adelmann et.al.|[2401.10007v1](http://arxiv.org/abs/2401.10007v1)|null|
 |**2024-01-11**|**NeuSpin: Design of a Reliable Edge Neuromorphic System Based on Spintronics for Green AI**|Soyed Tuhin Ahmed et.al.|[2401.06195v1](http://arxiv.org/abs/2401.06195v1)|null|
 |**2023-12-24**|**Suppression of Electromagnetic Crosstalk by Differential Excitation for SAW Generation**|Shunsuke Ota et.al.|[2312.15413v1](http://arxiv.org/abs/2312.15413v1)|null|
@@ -235,22 +302,33 @@
 |**2020-08-23**|**Picosecond Spin Orbit Torque Switching**|Kaushalya Jhuria et.al.|[1912.01377v4](http://arxiv.org/abs/1912.01377v4)|null|
 |**2019-12-03**|**Spin-Orbit-Torque-based Devices, Circuits and Architectures**|Farshad Moradi et.al.|[1912.01347v1](http://arxiv.org/abs/1912.01347v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261104>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261207>back to top</a>)</p>
 
 ## Neuromorphics - Spin diode
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-05-10**|**Non-Volatile Vortex MTJs with Opto-Electrical and Spin-Diode Nonlinearities as Multifunctional Neuromorphic Platforms**|Felix Oberbauer et.al.|[2603.02734v2](http://arxiv.org/abs/2603.02734v2)|null|
+|**2026-02-09**|**Large spin signal and spin rectification in folded-bilayer graphene**|Md. Anamul Hoque et.al.|[2511.01627v2](http://arxiv.org/abs/2511.01627v2)|null|
 |**2023-11-20**|**Electrical control of magnetism by electric field and current-induced torques**|Albert Fert et.al.|[2311.11724v1](http://arxiv.org/abs/2311.11724v1)|null|
 |**2023-01-27**|**A semi-analytical model to simulate the spin-diode effect and accelerate its use in neuromorphic computing**|Chloé Chopin et.al.|[2301.11980v1](http://arxiv.org/abs/2301.11980v1)|null|
 |**2023-01-10**|**Compensation of anisotropy in spin-Hall devices for neuromorphic applications**|Pankaj Sethi et.al.|[2301.03794v1](http://arxiv.org/abs/2301.03794v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261104>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261207>back to top</a>)</p>
 
 ## Neuromorphics - Online Learning
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-06-30**|**Distributed Hierarchical Temporal Memory with Shared Associative Memory for Cross-Entity Preemptive Warning**|Pavia Bera et.al.|[2606.31789v1](http://arxiv.org/abs/2606.31789v1)|null|
+|**2026-05-12**|**Heterogeneous SoC Integrating an Open-Source Recurrent SNN Accelerator for Neuromorphic Edge Computing on FPGA**|Michelangelo Barocci et.al.|[2605.12217v1](http://arxiv.org/abs/2605.12217v1)|null|
+|**2026-04-23**|**Shooting Neutrons at Neurons: Radiation Testing of a Spiking Neural Network on Flash-Based FPGAs**|Wim Nijsink et.al.|[2605.00030v1](http://arxiv.org/abs/2605.00030v1)|null|
+|**2026-03-25**|**Mixed-signal implementation of feedback-control optimizer for single-layer Spiking Neural Networks**|Jonathan Haag et.al.|[2603.24113v1](http://arxiv.org/abs/2603.24113v1)|null|
+|**2026-02-03**|**A feedback control optimizer for online and hardware-aware training of Spiking Neural Networks**|Matteo Saponati et.al.|[2602.13261v1](http://arxiv.org/abs/2602.13261v1)|null|
+|**2026-08-27**|**Toward all-optical unsupervised Hebbian learning in deep photonic neuromorphic networks**|Xi Li et.al.|[2601.22300v4](http://arxiv.org/abs/2601.22300v4)|null|
+|**2025-11-20**|**Bellman Memory Units: A neuromorphic framework for synaptic reinforcement learning with an evolving network topology**|Shreyan Banerjee et.al.|[2511.16066v1](http://arxiv.org/abs/2511.16066v1)|null|
+|**2025-10-29**|**Efficient Online Learning with Predictive Coding Networks: Exploiting Temporal Correlations**|Darius Masoum Zadeh-Jousdani et.al.|[2510.25993v1](http://arxiv.org/abs/2510.25993v1)|null|
+|**2025-09-08**|**Full Integer Arithmetic Online Training for Spiking Neural Networks**|Ismael Gomez et.al.|[2509.06636v1](http://arxiv.org/abs/2509.06636v1)|null|
 |**2025-06-23**|**Embedded FPGA Acceleration of Brain-Like Neural Networks: Online Learning to Scalable Inference**|Muhammad Ihsan Al Hafiz et.al.|[2506.18530v1](http://arxiv.org/abs/2506.18530v1)|null|
 |**2025-06-17**|**A Scalable Hybrid Training Approach for Recurrent Spiking Neural Networks**|Maximilian Baronig et.al.|[2506.14464v1](http://arxiv.org/abs/2506.14464v1)|**[link](https://github.com/imltugraz/hypr)**|
 |**2024-11-01**|**Reply to: Limitations in odour recognition and generalisation in a neuromorphic olfactory circuit**|Roy Moyal et.al.|[2411.10456v1](http://arxiv.org/abs/2411.10456v1)|null|
@@ -302,13 +380,24 @@
 |**2017-07-30**|**An Online Learning Algorithm for Neuromorphic Hardware Implementation**|Chetan Singh Thakur et.al.|[1505.02495v2](http://arxiv.org/abs/1505.02495v2)|null|
 |**2013-04-26**|**Synthesis of neural networks for spatio-temporal spike pattern recognition and processing**|J. Tapson et.al.|[1304.7118v1](http://arxiv.org/abs/1304.7118v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261104>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261207>back to top</a>)</p>
 
 ## Spintronics - RF
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
 |**2005-11-22**|**Magnetomechanical Torques in Small Magnetic Cantilevers**|Alexey A. Kovalev et.al.|[cond-mat/0511548v1](http://arxiv.org/abs/cond-mat/0511548v1)|null|
+|**2026-11-20**|**Voltage-Controlled Dielectric Cavity Magnonics in Epitaxial Fe Films on SrTiO3 Single Crystal Substrates**|Stijn Reniers et.al.|[2611.27837v1](http://arxiv.org/abs/2611.27837v1)|null|
+|**2026-11-11**|**Directed Domain Wall Motion by Radio-Frequency Currents**|Lukas Fischer et.al.|[2611.15305v1](http://arxiv.org/abs/2611.15305v1)|null|
+|**2026-11-09**|**Optically modulated field-dependent electrical response in a non-collinear antiferromagnet/ferromagnet heterostructure**|Adrielson Dias et.al.|[2611.13351v1](http://arxiv.org/abs/2611.13351v1)|null|
+|**2026-07-04**|**Spin-orbit torque-driven synthetic antiferromagnetic oscillator**|P. K. Rout et.al.|[2607.03708v1](http://arxiv.org/abs/2607.03708v1)|null|
+|**2026-10-27**|**Remotely programming the weights of a spintronic neural network by a radiofrequency broadcast signal**|M. Menshawy et.al.|[2604.24561v5](http://arxiv.org/abs/2604.24561v5)|null|
+|**2026-05-10**|**Non-Volatile Vortex MTJs with Opto-Electrical and Spin-Diode Nonlinearities as Multifunctional Neuromorphic Platforms**|Felix Oberbauer et.al.|[2603.02734v2](http://arxiv.org/abs/2603.02734v2)|null|
+|**2026-02-03**|**Origin of mixed anisotropy in crystalline Permalloy and amorphous Cobalt thin films individually deposited on Si substrate**|Kirti Kirti et.al.|[2602.03804v1](http://arxiv.org/abs/2602.03804v1)|null|
+|**2025-12-16**|**Topological-Insulator and Spintronic Boundary Electrodynamics for MRI RF Coils: A Theoretical Framework for Loss, Noise, and Reciprocity**|Zoran Milosavljevic et.al.|[2512.17949v1](http://arxiv.org/abs/2512.17949v1)|null|
+|**2026-05-05**|**Radio-frequency assisted switching in perpendicular magnetic tunnel junctions**|Mark Hayward et.al.|[2512.12172v2](http://arxiv.org/abs/2512.12172v2)|null|
+|**2025-10-06**|**Hybrid magnonic spintronic system for tunable broadband signal filtering and microwave generation**|A. Koujok et.al.|[2510.04976v1](http://arxiv.org/abs/2510.04976v1)|null|
+|**2025-08-28**|**Room temperature giant magnetoresistance detection of spin hall nano-oscillator dynamics in synthetic antiferromagnetic Spin-Valve**|Chunhao Li et.al.|[2508.18770v2](http://arxiv.org/abs/2508.18770v2)|null|
 |**2025-04-05**|**Spin-Torque-Driven Non-uniform Dynamics of an Antivortex Core in Truncated Astroid Shaped Nanomagnets**|Ahmet Koral Aykin et.al.|[2504.04273v1](http://arxiv.org/abs/2504.04273v1)|null|
 |**2025-03-31**|**Symmetry Enhanced Unconventional Spin Current Anisotropy in a Collinear Antiferromagnet**|Pankhuri Gupta et.al.|[2503.20545v2](http://arxiv.org/abs/2503.20545v2)|null|
 |**2025-03-04**|**Polycrystalline Morphology and Anomalous Hall Effect in RF-Sputtered Co2MnGa Films**|Carter E. Wade et.al.|[2503.02821v1](http://arxiv.org/abs/2503.02821v1)|null|
@@ -346,12 +435,68 @@
 |**2012-08-09**|**Disorder-free sputtering method on graphene**|Xue Peng Qiu et.al.|[1208.1835v1](http://arxiv.org/abs/1208.1835v1)|null|
 |**2012-05-21**|**Manipulating dipolar and spin-exchange interactions in spin-1 Bose-Einstein condensates**|Bo-Yuan Ning et.al.|[1201.1779v3](http://arxiv.org/abs/1201.1779v3)|null|
 
-<p align=right>(<a href=#Updated-on-20261104>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261207>back to top</a>)</p>
 
 ## Neuromorphics - FPGA
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-02**|**NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation**|Michail Rontionov et.al.|[2612.04296v1](http://arxiv.org/abs/2612.04296v1)|null|
+|**2026-12-01**|**Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA**|Rayane Rocha et.al.|[2612.02074v1](http://arxiv.org/abs/2612.02074v1)|null|
+|**2026-11-24**|**Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework**|Daniel Windhager et.al.|[2611.32758v1](http://arxiv.org/abs/2611.32758v1)|null|
+|**2026-10-28**|**SpikeAD: Toward Multiplication-Free Spike-Controlled Neuromorphic Architecture for Energy-Efficient Small Object Detection**|Zhifan Song et.al.|[2611.00112v1](http://arxiv.org/abs/2611.00112v1)|null|
+|**2026-10-26**|**SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers**|Ho Fung Tsoi et.al.|[2611.00104v1](http://arxiv.org/abs/2611.00104v1)|null|
+|**2026-10-29**|**HippocamFLEX: FPGA Prototyping of Hippocampus-Inspired Architecture for Context-Aware Sequence Prediction**|Bhuvanesh S. Kayarabettu et.al.|[2610.40932v1](http://arxiv.org/abs/2610.40932v1)|null|
+|**2026-10-29**|**Dynamic Powergrid Optimization with FPGA-based Neuromorphic Higher-order Ising Machines**|Saptarshi Maiti et.al.|[2610.40522v1](http://arxiv.org/abs/2610.40522v1)|null|
+|**2026-10-28**|**FPGAFly: A 166.7k-Neuron Fruit-Fly Connectome on One FPGA via Deferred Spike Expansion and Shared-Codeword States**|YE Ziyang et.al.|[2610.38118v1](http://arxiv.org/abs/2610.38118v1)|null|
+|**2026-10-19**|**Evaluating Spiking MoveNet Deployability for Near-Future Onboard Spiking Satellite Pose Estimation**|Jonathan Courtois et.al.|[2610.33061v1](http://arxiv.org/abs/2610.33061v1)|null|
+|**2026-10-17**|**SpikeAid: A Streaming Spiking Hearing Aid Framework for Joint Noise Reduction and Wide Dynamic Range Compression**|Xiang Hao et.al.|[2610.24696v1](http://arxiv.org/abs/2610.24696v1)|null|
+|**2026-10-13**|**Neuromorphic Satellite Intelligence: A Formal Framework for Event-Driven Architectures, Spike-Based Algorithms, and Quantitative Energy-Accuracy Trade-offs**|Suresh Kumar TP et.al.|[2610.12471v2](http://arxiv.org/abs/2610.12471v2)|null|
+|**2026-09-30**|**Neuromorphic Pseudo-Random Number Generators with a Low Power Hardware Implementation**|Jafar Shamsi et.al.|[2610.00719v1](http://arxiv.org/abs/2610.00719v1)|null|
+|**2026-09-29**|**Zephyr: An Efficient Audio Denoising System Using Spiking Neural Networks Enabled With A Sparsity-Aware Flexible FPGA PE Array**|Cheng-En Chang et.al.|[2609.37711v1](http://arxiv.org/abs/2609.37711v1)|null|
+|**2026-09-14**|**Scaled Hippocampus-inspired Neural Networks on Neuromorphic Memristive Hardware**|Joseph A. Kilgore et.al.|[2609.16429v1](http://arxiv.org/abs/2609.16429v1)|null|
+|**2026-09-09**|**SymbolicLight V2: Hybrid Neuromorphic Architecture and Sparse Execution for Low-Energy Language Inference**|Ting Liu et.al.|[2609.09772v1](http://arxiv.org/abs/2609.09772v1)|null|
+|**2026-09-02**|**A Reconfigurable Hybrid Convolutional-Fully Connected Neuromorphic Core for Biomedical Edge Inference**|Sarah Johari et.al.|[2609.03174v1](http://arxiv.org/abs/2609.03174v1)|null|
+|**2026-08-31**|**Conjoint Audio-to-Spikes Encoding and Processing for Efficient Neuromorphic Speech Recognition**|Valentin M. Meunier et.al.|[2608.30792v1](http://arxiv.org/abs/2608.30792v1)|null|
+|**2026-08-28**|**AI Hardware Accelerators for Large Language Models: Architectures and the Memory Wall**|Siddharth Patel et.al.|[2608.28048v1](http://arxiv.org/abs/2608.28048v1)|null|
+|**2026-09-12**|**Syn2Logic: End-to-End Neuromorphic Design Automation**|Artur Podobas et.al.|[2608.25536v2](http://arxiv.org/abs/2608.25536v2)|null|
+|**2026-08-01**|**A Time-Multiplexed Spiking Neural Network Accelerator with Pipelined Readout for FPGA Inference**|Reza Ansari et.al.|[2608.00595v1](http://arxiv.org/abs/2608.00595v1)|null|
+|**2026-07-03**|**Online Data Reduction with Spiking Neural Networks: A Temporal-Coincidence Encoder and Distributed SNN for the ePIC dRICH Detector**|Pierpaolo Perticaroli et.al.|[2607.03492v1](http://arxiv.org/abs/2607.03492v1)|null|
+|**2026-07-03**|**AIGOR: A Modular, Event-Driven Neuromorphic Architecture for Configurable SNN Inference**|Pierpaolo Perticaroli et.al.|[2607.03191v1](http://arxiv.org/abs/2607.03191v1)|null|
+|**2026-06-30**|**Intrinsically Stable Spiking Neural Networks: Overcoming the Performance Barrier in the Absence of Batch Normalization**|Ruichen Ma et.al.|[2606.31695v1](http://arxiv.org/abs/2606.31695v1)|null|
+|**2026-06-21**|**Multi-Level Resistive Synapses for On-Chip Neural Networks: A Physics-Based Design of a Memristive Crossbar Fabric with Quasi-Continuous Conductance States**|David Alejandro Trejo Pizzo et.al.|[2606.22621v1](http://arxiv.org/abs/2606.22621v1)|null|
+|**2026-06-17**|**FPGA-Accelerated Neuromorphic Vision System for Real-Time Orbital Object Detection**|Diego Hernández et.al.|[2606.20727v1](http://arxiv.org/abs/2606.20727v1)|null|
+|**2026-06-19**|**ExSpike: A General Full-Event Neuromorphic Architecture for Exploiting Irregular Sparsity with Event Compression**|Yuehai Chen et.al.|[2606.20414v2](http://arxiv.org/abs/2606.20414v2)|null|
+|**2026-06-08**|**Spiking Neural Network inference on FPGAs with hls4ml**|Barry M. Dillon et.al.|[2606.10008v1](http://arxiv.org/abs/2606.10008v1)|null|
+|**2026-05-27**|**EventShiftFlow: Towards Hardware-efficient FPGA-based Flow Estimation**|Arianna Alonso Bizzi et.al.|[2605.28312v1](http://arxiv.org/abs/2605.28312v1)|null|
+|**2026-05-15**|**Scalable neuromorphic computing from autonomous spiking dynamics in a clockless reconfigurable chip**|Eric Oliveira Gomes et.al.|[2605.16114v1](http://arxiv.org/abs/2605.16114v1)|null|
+|**2026-05-12**|**Heterogeneous SoC Integrating an Open-Source Recurrent SNN Accelerator for Neuromorphic Edge Computing on FPGA**|Michelangelo Barocci et.al.|[2605.12217v1](http://arxiv.org/abs/2605.12217v1)|null|
+|**2026-05-12**|**Native Explainability for Bayesian Confidence Propagation Neural Networks: A Framework for Trusted Brain-Like AI**|Georgios Makridis et.al.|[2605.11595v1](http://arxiv.org/abs/2605.11595v1)|null|
+|**2026-05-10**|**End-to-End Keyword Spotting on FPGA Using Graph Neural Networks with a Neuromorphic Auditory Sensor**|Wiktor Matykiewicz et.al.|[2605.09570v1](http://arxiv.org/abs/2605.09570v1)|null|
+|**2026-04-23**|**Shooting Neutrons at Neurons: Radiation Testing of a Spiking Neural Network on Flash-Based FPGAs**|Wim Nijsink et.al.|[2605.00030v1](http://arxiv.org/abs/2605.00030v1)|null|
+|**2026-08-27**|**Hardware-Software Co-Design for Event-Driven SNN Deployment on Low-Cost Neuromorphic FPGAs**|Jiwoon Lee et.al.|[2604.22179v2](http://arxiv.org/abs/2604.22179v2)|null|
+|**2026-04-03**|**YANA: Bridging the Neuromorphic Simulation-to-Hardware Gap**|Brian Pachideh et.al.|[2604.03432v1](http://arxiv.org/abs/2604.03432v1)|null|
+|**2026-03-30**|**AceleradorSNN: A Neuromorphic Cognitive System Integrating Spiking Neural Networks and DynamicImage Signal Processing on FPGA**|Daniel Gutierrez et.al.|[2603.28429v1](http://arxiv.org/abs/2603.28429v1)|null|
+|**2026-03-25**|**Characterization of Off-wafer Pulse Communication in BrainScaleS Neuromorphic System**|Bernhard Vogginger et.al.|[2603.24854v1](http://arxiv.org/abs/2603.24854v1)|null|
+|**2026-03-17**|**An FPGA-Based SoC Architecture with a RISC-V Controller for Energy-Efficient Temporal-Coding Spiking Neural Networks**|Mohammad Javad Sekonji et.al.|[2603.18054v1](http://arxiv.org/abs/2603.18054v1)|null|
+|**2026-03-11**|**An Event-Driven E-Skin System with Dynamic Binary Scanning and real time SNN Classification**|Gaishan Li et.al.|[2603.10537v1](http://arxiv.org/abs/2603.10537v1)|null|
+|**2026-02-18**|**Hardware-accelerated graph neural networks: an alternative approach for neuromorphic event-based audio classification and keyword spotting on SoC FPGA**|Kamil Jeziorek et.al.|[2602.16442v1](http://arxiv.org/abs/2602.16442v1)|null|
+|**2026-10-13**|**NeuroVLA: A Brain-inspired Embodied Intelligence for Fluid and Fast Reflexive Robotics Control**|Weiyu Guo et.al.|[2601.14628v2](http://arxiv.org/abs/2601.14628v2)|null|
+|**2026-01-17**|**Biological Intuition on Digital Hardware: An RTL Implementation of Poisson-Encoded SNNs for Static Image Classification**|Debabrata Das et.al.|[2601.12156v1](http://arxiv.org/abs/2601.12156v1)|null|
+|**2026-01-12**|**The Potential Impact of Neuromorphic Computing on Radio Telescope Observatories**|Nicholas J. Pritchard et.al.|[2601.07130v1](http://arxiv.org/abs/2601.07130v1)|null|
+|**2026-01-11**|**Neuromorphic FPGA Design for Digital Signal Processing**|Justin London et.al.|[2601.07069v1](http://arxiv.org/abs/2601.07069v1)|null|
+|**2026-01-15**|**Hardware Acceleration for Neural Networks: A Comprehensive Survey**|Bin Xu et.al.|[2512.23914v3](http://arxiv.org/abs/2512.23914v3)|null|
+|**2025-12-11**|**Neuromorphic Processor Employing FPGA Technology with Universal Interconnections**|Pracheta Harlikar et.al.|[2512.10180v1](http://arxiv.org/abs/2512.10180v1)|null|
+|**2025-12-03**|**The BrainScaleS-2 multi-chip system: Interconnecting continuous-time neuromorphic compute substrates**|Joscha Ilmberger et.al.|[2512.03781v1](http://arxiv.org/abs/2512.03781v1)|null|
+|**2026-04-13**|**Privacy-preserving fall detection at the edge using Sony IMX636 event-based vision sensor and Intel Loihi 2 neuromorphic processor**|Lyes Khacef et.al.|[2511.22554v3](http://arxiv.org/abs/2511.22554v3)|null|
+|**2025-11-20**|**Scenario-Aware Control of Segmented Ladder Bus: Design and FPGA Implementation**|Phu Khanh Huynh et.al.|[2511.15987v1](http://arxiv.org/abs/2511.15987v1)|null|
+|**2025-11-13**|**The Role of Advanced Computer Architectures in Accelerating Artificial Intelligence Workloads**|Shahid Amin et.al.|[2511.10010v1](http://arxiv.org/abs/2511.10010v1)|null|
+|**2025-11-09**|**SteganoSNN: SNN-Based Audio-in-Image Steganography with Encryption**|Biswajit Kumar Sahoo et.al.|[2511.06573v1](http://arxiv.org/abs/2511.06573v1)|null|
+|**2026-02-06**|**FeNN-DMA: A RISC-V SoC for SNN acceleration**|Zainab Aizaz et.al.|[2511.00732v2](http://arxiv.org/abs/2511.00732v2)|null|
+|**2025-10-22**|**Neuromorphic computing for anomaly detection in a laser powder bed fusion process**|Shreyan Banerjee et.al.|[2510.19309v1](http://arxiv.org/abs/2510.19309v1)|null|
+|**2025-09-22**|**CMOS Implementation of Field Programmable Spiking Neural Network for Hardware Reservoir Computing**|Ckristian Duran et.al.|[2509.17355v1](http://arxiv.org/abs/2509.17355v1)|null|
+|**2025-09-18**|**NEURAL: An Elastic Neuromorphic Architecture with Hybrid Data-Event Execution and On-the-fly Attention Dataflow**|Yuehai Chen et.al.|[2509.15036v1](http://arxiv.org/abs/2509.15036v1)|null|
+|**2025-07-31**|**Anomaly detection with spiking neural networks for LHC physics**|Barry M. Dillon et.al.|[2508.00063v1](http://arxiv.org/abs/2508.00063v1)|null|
 |**2025-07-23**|**A Robust, Open-Source Framework for Spiking Neural Networks on Low-End FPGAs**|Andrew Fan et.al.|[2507.07284v2](http://arxiv.org/abs/2507.07284v2)|null|
 |**2025-06-24**|**Higher-Order Neuromorphic Ising Machines -- Autoencoders and Fowler-Nordheim Annealers are all you need for Scalability**|Faiek Ahsan et.al.|[2506.19964v1](http://arxiv.org/abs/2506.19964v1)|null|
 |**2025-06-23**|**Embedded FPGA Acceleration of Brain-Like Neural Networks: Online Learning to Scalable Inference**|Muhammad Ihsan Al Hafiz et.al.|[2506.18530v1](http://arxiv.org/abs/2506.18530v1)|null|
@@ -360,16 +505,16 @@
 |**2025-06-13**|**FeNN: A RISC-V vector processor for Spiking Neural Network acceleration**|Zainab Aizaz et.al.|[2506.11760v1](http://arxiv.org/abs/2506.11760v1)|**[link](https://github.com/neworderofjamie/riscv_ise)**|
 |**2025-06-12**|**Mapping and Scheduling Spiking Neural Networks On Segmented Ladder Bus Architectures**|Phu Khanh Huynh et.al.|[2506.11286v1](http://arxiv.org/abs/2506.11286v1)|null|
 |**2025-06-11**|**An FPGA Compiler for On-the-Fly Adaptive CNN Deployment and Reconfiguration**|Alaa Mazouz et.al.|[2504.08534v3](http://arxiv.org/abs/2504.08534v3)|null|
-|**2025-04-23**|**A Quarter of a Century of Neuromorphic Architectures on FPGAs -- an Overview**|Wiktor J. Szczerek et.al.|[2502.20415v3](http://arxiv.org/abs/2502.20415v3)|null|
+|**2026-05-18**|**A Quarter of a Century of Neuromorphic Architectures on FPGAs -- an Overview**|Wiktor J. Szczerek et.al.|[2502.20415v4](http://arxiv.org/abs/2502.20415v4)|null|
 |**2025-02-24**|**A Review of Memory Wall for Neuromorphic Computing**|Dexter Le et.al.|[2502.16823v1](http://arxiv.org/abs/2502.16823v1)|null|
-|**2025-05-31**|**A General-Purpose Neuromorphic Sensor based on Spiketrum Algorithm: Hardware Details and Real-life Applications**|MHD Anas Alsakkal et.al.|[2501.18799v2](http://arxiv.org/abs/2501.18799v2)|null|
+|**2026-10-11**|**A General-Purpose Neuromorphic Sensor based on Spiketrum Algorithm: Hardware Details and Real-life Applications**|MHD Anas Alsakkal et.al.|[2501.18799v3](http://arxiv.org/abs/2501.18799v3)|null|
 |**2025-01-15**|**Neuromorphic Retina: An FPGA-based Emulator**|Prince Philip et.al.|[2501.08943v1](http://arxiv.org/abs/2501.08943v1)|null|
 |**2024-12-23**|**HPCNeuroNet: A Neuromorphic Approach Merging SNN Temporal Dynamics with Transformer Attention for FPGA-based Particle Physics**|Murat Isik et.al.|[2412.17571v1](http://arxiv.org/abs/2412.17571v1)|null|
 |**2024-12-16**|**High-speed and High-quality Vision Reconstruction of Spike Camera with Spike Stability Theorem**|Wei Zhang et.al.|[2412.11639v1](http://arxiv.org/abs/2412.11639v1)|null|
 |**2024-12-30**|**A High Energy-Efficiency Multi-core Neuromorphic Architecture for Deep SNN Training**|Mingjing Li et.al.|[2412.05302v3](http://arxiv.org/abs/2412.05302v3)|null|
 |**2024-10-16**|**An O(m+n)-Space Spatiotemporal Denoising Filter with Cache-Like Memories for Dynamic Vision Sensors**|Qinghang Zhao et.al.|[2410.12423v1](http://arxiv.org/abs/2410.12423v1)|null|
 |**2024-09-05**|**Revealing Untapped DSP Optimization Potentials for FPGA-Based Systolic Matrix Engines**|Jindong Li et.al.|[2409.03508v1](http://arxiv.org/abs/2409.03508v1)|null|
-|**2025-05-28**|**FireFly-S: Exploiting Dual-Side Sparsity for Spiking Neural Networks Acceleration with Reconfigurable Spatial Architecture**|Tenglong Li et.al.|[2408.15578v2](http://arxiv.org/abs/2408.15578v2)|null|
+|**2026-12-01**|**FireFly-S: Exploiting Dual-Side Sparsity for Spiking Neural Networks Acceleration with Reconfigurable Spatial Architecture**|Tenglong Li et.al.|[2408.15578v4](http://arxiv.org/abs/2408.15578v4)|null|
 |**2024-07-25**|**Preliminary Results of Neuromorphic Controller Design and a Parkinson's Disease Dataset Building for Closed-Loop Deep Brain Stimulation**|Ananna Biswas et.al.|[2407.17756v1](http://arxiv.org/abs/2407.17756v1)|null|
 |**2024-06-25**|**Embedded event based object detection with spiking neural network**|Jonathan Courtois et.al.|[2406.17617v1](http://arxiv.org/abs/2406.17617v1)|null|
 |**2024-05-31**|**Spiketrum: An FPGA-based Implementation of a Neuromorphic Cochlea**|MHD Anas Alsakkal et.al.|[2405.15923v3](http://arxiv.org/abs/2405.15923v3)|null|
@@ -385,6 +530,7 @@
 |**2023-09-12**|**Optimized Implementation of Neuromorphic HATS Algorithm on FPGA**|Khushal Sethi et.al.|[2309.07077v1](http://arxiv.org/abs/2309.07077v1)|null|
 |**2023-08-17**|**Development of an interface for digital neuromorphic hardware based on an FPGA**|René Harmann et.al.|[2308.09049v1](http://arxiv.org/abs/2308.09049v1)|null|
 |**2023-07-27**|**Functional Specification of the RAVENS Neuroprocessor**|Adam Z. Foshie et.al.|[2307.15232v1](http://arxiv.org/abs/2307.15232v1)|null|
+|**2025-04-07**|**A Survey on Deep Learning Hardware Accelerators for Heterogeneous HPC Platforms**|Cristina Silvano et.al.|[2306.15552v3](http://arxiv.org/abs/2306.15552v3)|null|
 |**2023-05-04**|**NEUROPULS: NEUROmorphic energy-efficient secure accelerators based on Phase change materials aUgmented siLicon photonicS**|Fabio Pavanello et.al.|[2305.03139v1](http://arxiv.org/abs/2305.03139v1)|null|
 |**2023-01-24**|**ETLP: Event-based Three-factor Local Plasticity for online learning with neuromorphic hardware**|Fernando M. Quintana et.al.|[2301.08281v2](http://arxiv.org/abs/2301.08281v2)|**[link](https://github.com/ferqui/etlp)**|
 |**2024-06-25**|**Embedded Silicon-Organic Integrated Neuromorphic System**|Shengjie Zheng et.al.|[2210.12064v2](http://arxiv.org/abs/2210.12064v2)|null|
@@ -421,5 +567,5 @@
 |**2013-04-02**|**Event management for large scale event-driven digital hardware spiking neural networks**|Louis-Charles Caron et.al.|[1304.0640v1](http://arxiv.org/abs/1304.0640v1)|null|
 |**2012-12-16**|**Biologically Inspired Spiking Neurons : Piecewise Linear Models and Digital Implementation**|Hamid Soleimani et.al.|[1212.3765v1](http://arxiv.org/abs/1212.3765v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261104>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261207>back to top</a>)</p>
 
