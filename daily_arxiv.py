@@ -1,12 +1,10 @@
 import datetime
-import requests
 import json
 import arxiv
 import os
+import re
 from collections import OrderedDict
 
-
-base_url = "https://arxiv.paperswithcode.com/api/v0/papers/"
 
 def get_authors(authors, first_author = False):
     output = str()
@@ -23,93 +21,39 @@ def sort_papers(papers):
         output[key] = papers[key]
     return output    
 
-def get_daily_papers(topic,query="SNN", max_results=2):
-    """
-    @param topic: str
-    @param query: str
-    @return paper_with_code: dict
-    """
-
-    # output 
-    content = dict() 
-    content_to_web = dict()
-
-    # content
-    output = dict()
-    
-    search_engine = arxiv.Search(
-        query = query,
-        max_results = max_results,
-        sort_by = arxiv.SortCriterion.SubmittedDate
+# Use one client for all topics so arXiv request pacing applies across searches.
+def get_daily_papers(topic, query="SNN", max_results=2, *, client=None):
+    if client is None:
+        client = arxiv.Client(page_size=100)
+    search = arxiv.Search(
+        query=query,
+        max_results=max_results,
+        sort_by=arxiv.SortCriterion.SubmittedDate,
     )
-
-    cnt = 0
-
-    for result in search_engine.results():
-
-        paper_id            = result.get_short_id()
-        paper_title         = result.title
-        paper_url           = result.entry_id
-        code_url            = base_url + paper_id
-        paper_abstract      = result.summary.replace("\n"," ")
-        paper_authors       = get_authors(result.authors)
-        paper_first_author  = get_authors(result.authors,first_author = True)
-        primary_category    = result.primary_category
-        publish_time        = result.published.date()
-        update_time         = result.updated.date()
-        comments            = result.comment
+    content = {}
+    content_to_web = {}
+    for result in client.results(search):
+        paper_id = result.get_short_id()
+        paper_key = re.sub(r"v[0-9]+$", "", paper_id)
+        title = " ".join(result.title.split()).replace("|", "&#124;")
+        author = str(get_authors(result.authors, first_author=True)) if result.authors else "Unknown"
+        url = result.entry_id
+        updated = result.updated.date()
+        # The retired Papers with Code endpoint must not gate paper collection.
+        # Existing code links are retained when we merge this row into the archive.
+        content[paper_key] = f"|**{updated}**|**{title}**|{author} et.al.|[{paper_id}]({url})|null|\n"
+        content_to_web[paper_key] = f"- {updated}, **{title}**, {author} et.al., Paper: [{url}]({url})\n"
+    return {topic: content}, {topic: content_to_web}
 
 
-      
-        print("Time = ", update_time ,
-              " title = ", paper_title,
-              " author = ", paper_first_author)
-
-        # eg: 2108.09112v1 -> 2108.09112
-        ver_pos = paper_id.find('v')
-        if ver_pos == -1:
-            paper_key = paper_id
-        else:
-            paper_key = paper_id[0:ver_pos]    
-
-        try:
-            r = requests.get(code_url).json()
-            # source code link
-            if "official" in r and r["official"]:
-                cnt += 1
-                repo_url = r["official"]["url"]
-                content[paper_key] = f"|**{update_time}**|**{paper_title}**|{paper_first_author} et.al.|[{paper_id}]({paper_url})|**[link]({repo_url})**|\n"
-                content_to_web[paper_key] = f"- {update_time}, **{paper_title}**, {paper_first_author} et.al., Paper: [{paper_url}]({paper_url}), Code: **[{repo_url}]({repo_url})**"
-
-            else:
-                content[paper_key] = f"|**{update_time}**|**{paper_title}**|{paper_first_author} et.al.|[{paper_id}]({paper_url})|null|\n"
-                content_to_web[paper_key] = f"- {update_time}, **{paper_title}**, {paper_first_author} et.al., Paper: [{paper_url}]({paper_url})"
-
-            # TODO: select useful comments
-            comments = None
-            if comments != None:
-                content_to_web[paper_key] = content_to_web[paper_key] + f", {comments}\n"
-            else:
-                content_to_web[paper_key] = content_to_web[paper_key] + f"\n"
-
-        except Exception as e:
-            print(f"exception: {e} with id: {paper_key}")
-
-    data = {topic:content}
-    data_web = {topic:content_to_web}
-    return data,data_web 
-
-# def update_json_file(filename, data_all):
-   
-#     new_data = {}
-
-#     for data in data_all:
-#         for keyword, papers in data.items():
-#             new_data[keyword] = papers
-
-#     with open(filename, "w") as f:
-#         json.dump(new_data, f, indent=2)
-
+def retain_code_link(previous, current):
+    if previous and isinstance(current, str) and current.endswith("|null|\n"):
+        old_columns = previous.rstrip().rsplit("|", 2)
+        if len(old_columns) == 3 and old_columns[-1] == "":
+            code = old_columns[-2].strip()
+            if "](" in code:
+                return current.removesuffix("|null|\n") + f"|{code}|\n"
+    return current
 
 
 def update_json_file(filename, data_all):
@@ -138,7 +82,8 @@ def update_json_file(filename, data_all):
         merged_papers = old_data.get(keyword, {}).copy()
         for data in data_all:
             if keyword in data:
-                merged_papers.update(data[keyword])
+                for paper_id, row in data[keyword].items():
+                    merged_papers[paper_id] = retain_code_link(merged_papers.get(paper_id), row)
         updated_data[keyword] = merged_papers
 
     # 4. Write to JSON file (save sequentially)
@@ -247,36 +192,32 @@ def json_to_md(filename,md_filename,
 
  
 
-if __name__ == "__main__":
+TOPICS = {
+    "Neuromorphics - Spintronics": '"Neuromorphic" AND "spintronics"',
+    "Spintronics - Circuit": '"Spintronics" AND "Circuit"',
+    "Neuromorphics - Spin diode": '"Neuromorphic" AND "Spin diode"',
+    "Neuromorphics - Online Learning": '"Neuromorphic" AND "Online learning"',
+    "Spintronics - RF": '"Spintronics" AND "RF"',
+    "Neuromorphics - FPGA": '"Neuromorphic" AND "FPGA"',
+}
+MAX_RESULTS = 100
 
-    data_collector = []
-    data_collector_web= []
-    
-    keywords = dict()
-    # keywords["Neuromorphics"]                    = "\"Neuromorphic\"OR\"Neuromorphics\""
-    keywords["Neuromorphics - Spintronics"]  = "\"Neuromorphic\"AND\"spintronics\""
-    keywords["Spintronics - Circuit"]  = "\"Spintronics\"AND\"Circuit\""  
-    keywords["Neuromorphics - Spin diode"]  = "\"Neuromorphic\"AND\"Spin diode\""
-    keywords["Neuromorphics - Online Learning"]  = "\"Neuromorphic\"AND\"Online learning\""
-    keywords["Spintronics - RF"]  = "\"Spintronics\"AND\"RF\""
-    keywords["Neuromorphics - FPGA"]  = "\"Neuromorphic\"AND\"FPGA\""
- 
 
-    for topic,keyword in keywords.items():
- 
-        # topic = keyword.replace("\"","")
-        print("Keyword: " + topic)
+def main():
+    client = arxiv.Client(page_size=MAX_RESULTS)
+    collected = []
+    for topic, query in TOPICS.items():
+        data, _ = get_daily_papers(topic, query, MAX_RESULTS, client=client)
+        print(f"{topic}: {len(data[topic])} papers")
+        collected.append(data)
 
-        data,data_web = get_daily_papers(topic, query = keyword, max_results = 100)
-        data_collector.append(data)
-        data_collector_web.append(data_web)
+    if not any(papers for result in collected for papers in result.values()):
+        raise RuntimeError("arXiv returned no papers across all topics; archive not updated")
 
-        print("\n")
-
-    # 1. update README.md file
     json_file = "neuromorphic-arxiv-daily.json"
-    md_file   = "README.md"
-    # update json data
-    update_json_file(json_file,data_collector)
-    # json data to markdown
-    json_to_md(json_file,md_file)
+    update_json_file(json_file, collected)
+    json_to_md(json_file, "README.md")
+
+
+if __name__ == "__main__":
+    main()
