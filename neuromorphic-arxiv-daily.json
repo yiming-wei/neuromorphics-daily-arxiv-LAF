@@ -279,7 +279,8 @@
     "2511.01370": "|**2025-11-03**|**Intertwined Hyperferroelectricity, Tunable Multiple Topological Phases and Giant Rashba Effect in Wurtzite LiZnAs**|Saurav Patel et.al.|[2511.01370v1](http://arxiv.org/abs/2511.01370v1)|null|\n",
     "2510.22221": "|**2026-02-22**|**HPC-Driven Modeling with ML-Based Surrogates for Magnon-Photon Dynamics in Hybrid Quantum Systems**|Jialin Song et.al.|[2510.22221v3](http://arxiv.org/abs/2510.22221v3)|null|\n",
     "2510.04976": "|**2025-10-06**|**Hybrid magnonic spintronic system for tunable broadband signal filtering and microwave generation**|A. Koujok et.al.|[2510.04976v1](http://arxiv.org/abs/2510.04976v1)|null|\n",
-    "2507.22846": "|**2025-07-30**|**Digital Quantum Simulation of Spin Transport**|Yi-Ting Lee et.al.|[2507.22846v1](http://arxiv.org/abs/2507.22846v1)|null|\n"
+    "2507.22846": "|**2025-07-30**|**Digital Quantum Simulation of Spin Transport**|Yi-Ting Lee et.al.|[2507.22846v1](http://arxiv.org/abs/2507.22846v1)|null|\n",
+    "2612.08330": "|**2026-12-04**|**Optically Tunable Topological States and Exchange Engineering via Charge-Transfer Excitation in a Van der Waals Antiferromagnet CrPS4**|Muhammad Hassan Shaikh et.al.|[2612.08330v1](http://arxiv.org/abs/2612.08330v1)|null|\n"
   },
   "Neuromorphics - Spin diode": {
     "2311.11724": "|**2023-11-20**|**Electrical control of magnetism by electric field and current-induced torques**|Albert Fert et.al.|[2311.11724v1](http://arxiv.org/abs/2311.11724v1)|null|\n",
@@ -471,7 +472,7 @@
     "2612.04296": "|**2026-12-02**|**NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation**|Michail Rontionov et.al.|[2612.04296v1](http://arxiv.org/abs/2612.04296v1)|null|\n",
     "2612.02074": "|**2026-12-01**|**Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA**|Rayane Rocha et.al.|[2612.02074v1](http://arxiv.org/abs/2612.02074v1)|null|\n",
     "2611.32758": "|**2026-11-24**|**Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework**|Daniel Windhager et.al.|[2611.32758v1](http://arxiv.org/abs/2611.32758v1)|null|\n",
-    "2610.40932": "|**2026-10-29**|**HippocamFLEX: FPGA Prototyping of Hippocampus-Inspired Architecture for Context-Aware Sequence Prediction**|Bhuvanesh S. Kayarabettu et.al.|[2610.40932v1](http://arxiv.org/abs/2610.40932v1)|null|\n",
+    "2610.40932": "|**2026-12-07**|**HippocamFLEX: FPGA Prototyping of Hippocampus-Inspired Architecture for Context-Aware Sequence Prediction**|Bhuvanesh S. Kayarabettu et.al.|[2610.40932v2](http://arxiv.org/abs/2610.40932v2)|null|\n",
     "2610.40522": "|**2026-10-29**|**Dynamic Powergrid Optimization with FPGA-based Neuromorphic Higher-order Ising Machines**|Saptarshi Maiti et.al.|[2610.40522v1](http://arxiv.org/abs/2610.40522v1)|null|\n",
     "2611.00112": "|**2026-10-28**|**SpikeAD: Toward Multiplication-Free Spike-Controlled Neuromorphic Architecture for Energy-Efficient Small Object Detection**|Zhifan Song et.al.|[2611.00112v1](http://arxiv.org/abs/2611.00112v1)|null|\n",
     "2610.38118": "|**2026-10-28**|**FPGAFly: A 166.7k-Neuron Fruit-Fly Connectome on One FPGA via Deferred Spike Expansion and Shared-Codeword States**|YE Ziyang et.al.|[2610.38118v1](http://arxiv.org/abs/2610.38118v1)|null|\n",
