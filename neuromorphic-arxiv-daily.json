@@ -120,7 +120,7 @@
     "2609.15619": "|**2026-09-14**|**Beyond binary at submicron dimensions: crossed-ellipse MTJ free layers as multi-state cells for spintronic crossbars**|Arup Ghosh et.al.|[2609.15619v1](http://arxiv.org/abs/2609.15619v1)|null|\n",
     "2609.10131": "|**2026-09-09**|**Reconfigurable field-free spin Hall nano-oscillators enabled by crystallographic anisotropy in epitaxial Co/Pt**|Jong-Guk Choi et.al.|[2609.10131v1](http://arxiv.org/abs/2609.10131v1)|null|\n",
     "2607.20040": "|**2026-07-22**|**Exploring Multifunctionality in MgO-Based Magnetic Tunnel Junctions with Coexisting Magnetoresistance and Memristive Properties**|Alejandro Schulman et.al.|[2607.20040v1](http://arxiv.org/abs/2607.20040v1)|null|\n",
-    "2606.27365": "|**2026-06-25**|**3D Imaging of Complex Skyrmion and Hopf Topologies in an Extended Sample**|I. Binnie et.al.|[2606.27365v1](http://arxiv.org/abs/2606.27365v1)|null|\n",
+    "2606.27365": "|**2026-12-07**|**3D Imaging of Complex Skyrmion and Hopf Topologies in an Extended Sample**|I. Binnie et.al.|[2606.27365v2](http://arxiv.org/abs/2606.27365v2)|null|\n",
     "2606.26727": "|**2026-06-25**|**One-shot prediction of noise-induced bifurcations with reservoir computing**|Nozomi Akashi et.al.|[2606.26727v1](http://arxiv.org/abs/2606.26727v1)|null|\n",
     "2606.23423": "|**2026-06-22**|**Hopf bifurcation and stochastic spiking in an antiferromagnetic FitzHugh--Nagumo normal form**|D. Maroulakos et.al.|[2606.23423v1](http://arxiv.org/abs/2606.23423v1)|null|\n",
     "2605.22625": "|**2026-08-01**|**Spintronic Neuromorphic Hardware Using Domain Wall-Based Neurons and Quantized Synapses**|Sakshi Kiran Bandekar et.al.|[2605.22625v2](http://arxiv.org/abs/2605.22625v2)|null|\n",
@@ -348,7 +348,8 @@
     "2601.22300": "|**2026-08-27**|**Toward all-optical unsupervised Hebbian learning in deep photonic neuromorphic networks**|Xi Li et.al.|[2601.22300v4](http://arxiv.org/abs/2601.22300v4)|null|\n",
     "2511.16066": "|**2025-11-20**|**Bellman Memory Units: A neuromorphic framework for synaptic reinforcement learning with an evolving network topology**|Shreyan Banerjee et.al.|[2511.16066v1](http://arxiv.org/abs/2511.16066v1)|null|\n",
     "2510.25993": "|**2025-10-29**|**Efficient Online Learning with Predictive Coding Networks: Exploiting Temporal Correlations**|Darius Masoum Zadeh-Jousdani et.al.|[2510.25993v1](http://arxiv.org/abs/2510.25993v1)|null|\n",
-    "2509.06636": "|**2025-09-08**|**Full Integer Arithmetic Online Training for Spiking Neural Networks**|Ismael Gomez et.al.|[2509.06636v1](http://arxiv.org/abs/2509.06636v1)|null|\n"
+    "2509.06636": "|**2025-09-08**|**Full Integer Arithmetic Online Training for Spiking Neural Networks**|Ismael Gomez et.al.|[2509.06636v1](http://arxiv.org/abs/2509.06636v1)|null|\n",
+    "2612.12218": "|**2026-12-07**|**Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits**|Taisuke Katayose et.al.|[2612.12218v1](http://arxiv.org/abs/2612.12218v1)|null|\n"
   },
   "Spintronics - RF": {
     "2504.04273": "|**2025-04-05**|**Spin-Torque-Driven Non-uniform Dynamics of an Antivortex Core in Truncated Astroid Shaped Nanomagnets**|Ahmet Koral Aykin et.al.|[2504.04273v1](http://arxiv.org/abs/2504.04273v1)|null|\n",
@@ -476,7 +477,7 @@
     "2610.40522": "|**2026-10-29**|**Dynamic Powergrid Optimization with FPGA-based Neuromorphic Higher-order Ising Machines**|Saptarshi Maiti et.al.|[2610.40522v1](http://arxiv.org/abs/2610.40522v1)|null|\n",
     "2611.00112": "|**2026-10-28**|**SpikeAD: Toward Multiplication-Free Spike-Controlled Neuromorphic Architecture for Energy-Efficient Small Object Detection**|Zhifan Song et.al.|[2611.00112v1](http://arxiv.org/abs/2611.00112v1)|null|\n",
     "2610.38118": "|**2026-10-28**|**FPGAFly: A 166.7k-Neuron Fruit-Fly Connectome on One FPGA via Deferred Spike Expansion and Shared-Codeword States**|YE Ziyang et.al.|[2610.38118v1](http://arxiv.org/abs/2610.38118v1)|null|\n",
-    "2611.00104": "|**2026-10-26**|**SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers**|Ho Fung Tsoi et.al.|[2611.00104v1](http://arxiv.org/abs/2611.00104v1)|null|\n",
+    "2611.00104": "|**2026-12-08**|**SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers**|Ho Fung Tsoi et.al.|[2611.00104v2](http://arxiv.org/abs/2611.00104v2)|null|\n",
     "2610.33061": "|**2026-10-19**|**Evaluating Spiking MoveNet Deployability for Near-Future Onboard Spiking Satellite Pose Estimation**|Jonathan Courtois et.al.|[2610.33061v1](http://arxiv.org/abs/2610.33061v1)|null|\n",
     "2610.24696": "|**2026-10-17**|**SpikeAid: A Streaming Spiking Hearing Aid Framework for Joint Noise Reduction and Wide Dynamic Range Compression**|Xiang Hao et.al.|[2610.24696v1](http://arxiv.org/abs/2610.24696v1)|null|\n",
     "2610.00719": "|**2026-09-30**|**Neuromorphic Pseudo-Random Number Generators with a Low Power Hardware Implementation**|Jafar Shamsi et.al.|[2610.00719v1](http://arxiv.org/abs/2610.00719v1)|null|\n",

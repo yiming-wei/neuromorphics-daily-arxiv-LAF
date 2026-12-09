@@ -1,4 +1,4 @@
-## Updated on 2026.12.08
+## Updated on 2026.12.09
 
 <details>
   <summary>Table of Contents</summary>
@@ -30,7 +30,7 @@
 |**2026-09-14**|**Beyond binary at submicron dimensions: crossed-ellipse MTJ free layers as multi-state cells for spintronic crossbars**|Arup Ghosh et.al.|[2609.15619v1](http://arxiv.org/abs/2609.15619v1)|null|
 |**2026-09-09**|**Reconfigurable field-free spin Hall nano-oscillators enabled by crystallographic anisotropy in epitaxial Co/Pt**|Jong-Guk Choi et.al.|[2609.10131v1](http://arxiv.org/abs/2609.10131v1)|null|
 |**2026-07-22**|**Exploring Multifunctionality in MgO-Based Magnetic Tunnel Junctions with Coexisting Magnetoresistance and Memristive Properties**|Alejandro Schulman et.al.|[2607.20040v1](http://arxiv.org/abs/2607.20040v1)|null|
-|**2026-06-25**|**3D Imaging of Complex Skyrmion and Hopf Topologies in an Extended Sample**|I. Binnie et.al.|[2606.27365v1](http://arxiv.org/abs/2606.27365v1)|null|
+|**2026-12-07**|**3D Imaging of Complex Skyrmion and Hopf Topologies in an Extended Sample**|I. Binnie et.al.|[2606.27365v2](http://arxiv.org/abs/2606.27365v2)|null|
 |**2026-06-25**|**One-shot prediction of noise-induced bifurcations with reservoir computing**|Nozomi Akashi et.al.|[2606.26727v1](http://arxiv.org/abs/2606.26727v1)|null|
 |**2026-06-22**|**Hopf bifurcation and stochastic spiking in an antiferromagnetic FitzHugh--Nagumo normal form**|D. Maroulakos et.al.|[2606.23423v1](http://arxiv.org/abs/2606.23423v1)|null|
 |**2026-08-01**|**Spintronic Neuromorphic Hardware Using Domain Wall-Based Neurons and Quantized Synapses**|Sakshi Kiran Bandekar et.al.|[2605.22625v2](http://arxiv.org/abs/2605.22625v2)|null|
@@ -171,7 +171,7 @@
 |**2020-10-23**|**Recent Progress on Electrical Excitation and Manipulation of Spin-Waves in Spin Hall Nano-Oscillators**|Liyuan Li et.al.|[2006.09737v2](http://arxiv.org/abs/2006.09737v2)|null|
 |**2020-06-03**|**Giant voltage control of spin Hall nano-oscillator damping**|Himanshu Fulara et.al.|[2006.02151v1](http://arxiv.org/abs/2006.02151v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
 
 ## Spintronics - Circuit
 
@@ -303,7 +303,7 @@
 |**2020-08-23**|**Picosecond Spin Orbit Torque Switching**|Kaushalya Jhuria et.al.|[1912.01377v4](http://arxiv.org/abs/1912.01377v4)|null|
 |**2019-12-03**|**Spin-Orbit-Torque-based Devices, Circuits and Architectures**|Farshad Moradi et.al.|[1912.01347v1](http://arxiv.org/abs/1912.01347v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
 
 ## Neuromorphics - Spin diode
 
@@ -315,12 +315,13 @@
 |**2023-01-27**|**A semi-analytical model to simulate the spin-diode effect and accelerate its use in neuromorphic computing**|Chloé Chopin et.al.|[2301.11980v1](http://arxiv.org/abs/2301.11980v1)|null|
 |**2023-01-10**|**Compensation of anisotropy in spin-Hall devices for neuromorphic applications**|Pankaj Sethi et.al.|[2301.03794v1](http://arxiv.org/abs/2301.03794v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
 
 ## Neuromorphics - Online Learning
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-07**|**Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits**|Taisuke Katayose et.al.|[2612.12218v1](http://arxiv.org/abs/2612.12218v1)|null|
 |**2026-06-30**|**Distributed Hierarchical Temporal Memory with Shared Associative Memory for Cross-Entity Preemptive Warning**|Pavia Bera et.al.|[2606.31789v1](http://arxiv.org/abs/2606.31789v1)|null|
 |**2026-05-12**|**Heterogeneous SoC Integrating an Open-Source Recurrent SNN Accelerator for Neuromorphic Edge Computing on FPGA**|Michelangelo Barocci et.al.|[2605.12217v1](http://arxiv.org/abs/2605.12217v1)|null|
 |**2026-04-23**|**Shooting Neutrons at Neurons: Radiation Testing of a Spiking Neural Network on Flash-Based FPGAs**|Wim Nijsink et.al.|[2605.00030v1](http://arxiv.org/abs/2605.00030v1)|null|
@@ -381,7 +382,7 @@
 |**2017-07-30**|**An Online Learning Algorithm for Neuromorphic Hardware Implementation**|Chetan Singh Thakur et.al.|[1505.02495v2](http://arxiv.org/abs/1505.02495v2)|null|
 |**2013-04-26**|**Synthesis of neural networks for spatio-temporal spike pattern recognition and processing**|J. Tapson et.al.|[1304.7118v1](http://arxiv.org/abs/1304.7118v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
 
 ## Spintronics - RF
 
@@ -436,7 +437,7 @@
 |**2012-08-09**|**Disorder-free sputtering method on graphene**|Xue Peng Qiu et.al.|[1208.1835v1](http://arxiv.org/abs/1208.1835v1)|null|
 |**2012-05-21**|**Manipulating dipolar and spin-exchange interactions in spin-1 Bose-Einstein condensates**|Bo-Yuan Ning et.al.|[1201.1779v3](http://arxiv.org/abs/1201.1779v3)|null|
 
-<p align=right>(<a href=#Updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
 
 ## Neuromorphics - FPGA
 
@@ -446,7 +447,7 @@
 |**2026-12-01**|**Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA**|Rayane Rocha et.al.|[2612.02074v1](http://arxiv.org/abs/2612.02074v1)|null|
 |**2026-11-24**|**Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework**|Daniel Windhager et.al.|[2611.32758v1](http://arxiv.org/abs/2611.32758v1)|null|
 |**2026-10-28**|**SpikeAD: Toward Multiplication-Free Spike-Controlled Neuromorphic Architecture for Energy-Efficient Small Object Detection**|Zhifan Song et.al.|[2611.00112v1](http://arxiv.org/abs/2611.00112v1)|null|
-|**2026-10-26**|**SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers**|Ho Fung Tsoi et.al.|[2611.00104v1](http://arxiv.org/abs/2611.00104v1)|null|
+|**2026-12-08**|**SpikePID: Real-Time Neuromorphic Cluster Counting in Future Drift Chambers**|Ho Fung Tsoi et.al.|[2611.00104v2](http://arxiv.org/abs/2611.00104v2)|null|
 |**2026-12-07**|**HippocamFLEX: FPGA Prototyping of Hippocampus-Inspired Architecture for Context-Aware Sequence Prediction**|Bhuvanesh S. Kayarabettu et.al.|[2610.40932v2](http://arxiv.org/abs/2610.40932v2)|null|
 |**2026-10-29**|**Dynamic Powergrid Optimization with FPGA-based Neuromorphic Higher-order Ising Machines**|Saptarshi Maiti et.al.|[2610.40522v1](http://arxiv.org/abs/2610.40522v1)|null|
 |**2026-10-28**|**FPGAFly: A 166.7k-Neuron Fruit-Fly Connectome on One FPGA via Deferred Spike Expansion and Shared-Codeword States**|YE Ziyang et.al.|[2610.38118v1](http://arxiv.org/abs/2610.38118v1)|null|
@@ -568,5 +569,5 @@
 |**2013-04-02**|**Event management for large scale event-driven digital hardware spiking neural networks**|Louis-Charles Caron et.al.|[1304.0640v1](http://arxiv.org/abs/1304.0640v1)|null|
 |**2012-12-16**|**Biologically Inspired Spiking Neurons : Piecewise Linear Models and Digital Implementation**|Hamid Soleimani et.al.|[1212.3765v1](http://arxiv.org/abs/1212.3765v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261208>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261209>back to top</a>)</p>
 
