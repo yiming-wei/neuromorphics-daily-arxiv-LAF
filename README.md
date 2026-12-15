@@ -1,4 +1,4 @@
-## Updated on 2026.12.13
+## Updated on 2026.12.15
 
 <details>
   <summary>Table of Contents</summary>
@@ -171,7 +171,7 @@
 |**2020-10-23**|**Recent Progress on Electrical Excitation and Manipulation of Spin-Waves in Spin Hall Nano-Oscillators**|Liyuan Li et.al.|[2006.09737v2](http://arxiv.org/abs/2006.09737v2)|null|
 |**2020-06-03**|**Giant voltage control of spin Hall nano-oscillator damping**|Himanshu Fulara et.al.|[2006.02151v1](http://arxiv.org/abs/2006.02151v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
 
 ## Spintronics - Circuit
 
@@ -303,7 +303,7 @@
 |**2020-08-23**|**Picosecond Spin Orbit Torque Switching**|Kaushalya Jhuria et.al.|[1912.01377v4](http://arxiv.org/abs/1912.01377v4)|null|
 |**2019-12-03**|**Spin-Orbit-Torque-based Devices, Circuits and Architectures**|Farshad Moradi et.al.|[1912.01347v1](http://arxiv.org/abs/1912.01347v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
 
 ## Neuromorphics - Spin diode
 
@@ -315,7 +315,7 @@
 |**2023-01-27**|**A semi-analytical model to simulate the spin-diode effect and accelerate its use in neuromorphic computing**|Chloé Chopin et.al.|[2301.11980v1](http://arxiv.org/abs/2301.11980v1)|null|
 |**2023-01-10**|**Compensation of anisotropy in spin-Hall devices for neuromorphic applications**|Pankaj Sethi et.al.|[2301.03794v1](http://arxiv.org/abs/2301.03794v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
 
 ## Neuromorphics - Online Learning
 
@@ -382,7 +382,7 @@
 |**2017-07-30**|**An Online Learning Algorithm for Neuromorphic Hardware Implementation**|Chetan Singh Thakur et.al.|[1505.02495v2](http://arxiv.org/abs/1505.02495v2)|null|
 |**2013-04-26**|**Synthesis of neural networks for spatio-temporal spike pattern recognition and processing**|J. Tapson et.al.|[1304.7118v1](http://arxiv.org/abs/1304.7118v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
 
 ## Spintronics - RF
 
@@ -437,13 +437,13 @@
 |**2012-08-09**|**Disorder-free sputtering method on graphene**|Xue Peng Qiu et.al.|[1208.1835v1](http://arxiv.org/abs/1208.1835v1)|null|
 |**2012-05-21**|**Manipulating dipolar and spin-exchange interactions in spin-1 Bose-Einstein condensates**|Bo-Yuan Ning et.al.|[1201.1779v3](http://arxiv.org/abs/1201.1779v3)|null|
 
-<p align=right>(<a href=#Updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
 
 ## Neuromorphics - FPGA
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-02**|**NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation**|Michail Rontionov et.al.|[2612.04296v1](http://arxiv.org/abs/2612.04296v1)|null|
+|**2026-12-12**|**NIR2FPGA: Compiling Dataflow Accelerators from the Neuromorphic Intermediate Representation**|Michail Rontionov et.al.|[2612.04296v2](http://arxiv.org/abs/2612.04296v2)|null|
 |**2026-12-01**|**Talk to look: Modulating spiking-based visual attention through keyword spotting on FPGA**|Rayane Rocha et.al.|[2612.02074v1](http://arxiv.org/abs/2612.02074v1)|null|
 |**2026-11-24**|**Low-Power Spiking Neural Network Acceleration with Differential Time Representation: A Modular Hardware Framework**|Daniel Windhager et.al.|[2611.32758v1](http://arxiv.org/abs/2611.32758v1)|null|
 |**2026-10-28**|**SpikeAD: Toward Multiplication-Free Spike-Controlled Neuromorphic Architecture for Energy-Efficient Small Object Detection**|Zhifan Song et.al.|[2611.00112v1](http://arxiv.org/abs/2611.00112v1)|null|
@@ -569,5 +569,5 @@
 |**2013-04-02**|**Event management for large scale event-driven digital hardware spiking neural networks**|Louis-Charles Caron et.al.|[1304.0640v1](http://arxiv.org/abs/1304.0640v1)|null|
 |**2012-12-16**|**Biologically Inspired Spiking Neurons : Piecewise Linear Models and Digital Implementation**|Hamid Soleimani et.al.|[1212.3765v1](http://arxiv.org/abs/1212.3765v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261213>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261215>back to top</a>)</p>
 
