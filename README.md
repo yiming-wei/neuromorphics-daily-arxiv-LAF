@@ -35,7 +35,7 @@
 |**2026-06-25**|**One-shot prediction of noise-induced bifurcations with reservoir computing**|Nozomi Akashi et.al.|[2606.26727v1](http://arxiv.org/abs/2606.26727v1)|null|
 |**2026-06-22**|**Hopf bifurcation and stochastic spiking in an antiferromagnetic FitzHugh--Nagumo normal form**|D. Maroulakos et.al.|[2606.23423v1](http://arxiv.org/abs/2606.23423v1)|null|
 |**2026-08-01**|**Spintronic Neuromorphic Hardware Using Domain Wall-Based Neurons and Quantized Synapses**|Sakshi Kiran Bandekar et.al.|[2605.22625v2](http://arxiv.org/abs/2605.22625v2)|null|
-|**2026-10-27**|**Remotely programming the weights of a spintronic neural network by a radiofrequency broadcast signal**|M. Menshawy et.al.|[2604.24561v5](http://arxiv.org/abs/2604.24561v5)|null|
+|**2026-12-15**|**Remotely programming the weights of a spintronic neural network by a radiofrequency broadcast signal**|M. Menshawy et.al.|[2604.24561v6](http://arxiv.org/abs/2604.24561v6)|null|
 |**2026-09-17**|**NeuroPDE+: A Scalable Neuromorphic PDE Accelerator Based on Spintronic and Ferroelectric Devices**|Siqing Fu et.al.|[2603.28042v3](http://arxiv.org/abs/2603.28042v3)|null|
 |**2026-03-04**|**Trainable Neuromorphic Spintronic Hardware Via Analog Finite-Difference Gradient Methods**|Catarina Pereira et.al.|[2603.03947v1](http://arxiv.org/abs/2603.03947v1)|null|
 |**2026-05-10**|**Non-Volatile Vortex MTJs with Opto-Electrical and Spin-Diode Nonlinearities as Multifunctional Neuromorphic Platforms**|Felix Oberbauer et.al.|[2603.02734v2](http://arxiv.org/abs/2603.02734v2)|null|
@@ -394,7 +394,7 @@
 |**2026-11-11**|**Directed Domain Wall Motion by Radio-Frequency Currents**|Lukas Fischer et.al.|[2611.15305v1](http://arxiv.org/abs/2611.15305v1)|null|
 |**2026-11-09**|**Optically modulated field-dependent electrical response in a non-collinear antiferromagnet/ferromagnet heterostructure**|Adrielson Dias et.al.|[2611.13351v1](http://arxiv.org/abs/2611.13351v1)|null|
 |**2026-07-04**|**Spin-orbit torque-driven synthetic antiferromagnetic oscillator**|P. K. Rout et.al.|[2607.03708v1](http://arxiv.org/abs/2607.03708v1)|null|
-|**2026-10-27**|**Remotely programming the weights of a spintronic neural network by a radiofrequency broadcast signal**|M. Menshawy et.al.|[2604.24561v5](http://arxiv.org/abs/2604.24561v5)|null|
+|**2026-12-15**|**Remotely programming the weights of a spintronic neural network by a radiofrequency broadcast signal**|M. Menshawy et.al.|[2604.24561v6](http://arxiv.org/abs/2604.24561v6)|null|
 |**2026-05-10**|**Non-Volatile Vortex MTJs with Opto-Electrical and Spin-Diode Nonlinearities as Multifunctional Neuromorphic Platforms**|Felix Oberbauer et.al.|[2603.02734v2](http://arxiv.org/abs/2603.02734v2)|null|
 |**2026-02-03**|**Origin of mixed anisotropy in crystalline Permalloy and amorphous Cobalt thin films individually deposited on Si substrate**|Kirti Kirti et.al.|[2602.03804v1](http://arxiv.org/abs/2602.03804v1)|null|
 |**2025-12-16**|**Topological-Insulator and Spintronic Boundary Electrodynamics for MRI RF Coils: A Theoretical Framework for Loss, Noise, and Reciprocity**|Zoran Milosavljevic et.al.|[2512.17949v1](http://arxiv.org/abs/2512.17949v1)|null|
