@@ -350,7 +350,8 @@
     "2511.16066": "|**2025-11-20**|**Bellman Memory Units: A neuromorphic framework for synaptic reinforcement learning with an evolving network topology**|Shreyan Banerjee et.al.|[2511.16066v1](http://arxiv.org/abs/2511.16066v1)|null|\n",
     "2510.25993": "|**2025-10-29**|**Efficient Online Learning with Predictive Coding Networks: Exploiting Temporal Correlations**|Darius Masoum Zadeh-Jousdani et.al.|[2510.25993v1](http://arxiv.org/abs/2510.25993v1)|null|\n",
     "2509.06636": "|**2025-09-08**|**Full Integer Arithmetic Online Training for Spiking Neural Networks**|Ismael Gomez et.al.|[2509.06636v1](http://arxiv.org/abs/2509.06636v1)|null|\n",
-    "2612.12218": "|**2026-12-07**|**Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits**|Taisuke Katayose et.al.|[2612.12218v1](http://arxiv.org/abs/2612.12218v1)|null|\n"
+    "2612.12218": "|**2026-12-07**|**Backpropagation-Free Local Unsupervised Learning on Recurrent Neural Circuits**|Taisuke Katayose et.al.|[2612.12218v1](http://arxiv.org/abs/2612.12218v1)|null|\n",
+    "2606.06159": "|**2026-12-16**|**An Event-Driven Neuromorphic Engine With Timing-Encoded Power-of-Two Supervised Learning**|Haihang Xia et.al.|[2606.06159v3](http://arxiv.org/abs/2606.06159v3)|null|\n"
   },
   "Spintronics - RF": {
     "2504.04273": "|**2025-04-05**|**Spin-Torque-Driven Non-uniform Dynamics of an Antivortex Core in Truncated Astroid Shaped Nanomagnets**|Ahmet Koral Aykin et.al.|[2504.04273v1](http://arxiv.org/abs/2504.04273v1)|null|\n",
@@ -527,6 +528,7 @@
     "2509.17355": "|**2025-09-22**|**CMOS Implementation of Field Programmable Spiking Neural Network for Hardware Reservoir Computing**|Ckristian Duran et.al.|[2509.17355v1](http://arxiv.org/abs/2509.17355v1)|null|\n",
     "2509.15036": "|**2025-09-18**|**NEURAL: An Elastic Neuromorphic Architecture with Hybrid Data-Event Execution and On-the-fly Attention Dataflow**|Yuehai Chen et.al.|[2509.15036v1](http://arxiv.org/abs/2509.15036v1)|null|\n",
     "2508.00063": "|**2025-07-31**|**Anomaly detection with spiking neural networks for LHC physics**|Barry M. Dillon et.al.|[2508.00063v1](http://arxiv.org/abs/2508.00063v1)|null|\n",
-    "2306.15552": "|**2025-04-07**|**A Survey on Deep Learning Hardware Accelerators for Heterogeneous HPC Platforms**|Cristina Silvano et.al.|[2306.15552v3](http://arxiv.org/abs/2306.15552v3)|null|\n"
+    "2306.15552": "|**2025-04-07**|**A Survey on Deep Learning Hardware Accelerators for Heterogeneous HPC Platforms**|Cristina Silvano et.al.|[2306.15552v3](http://arxiv.org/abs/2306.15552v3)|null|\n",
+    "2606.06159": "|**2026-12-16**|**An Event-Driven Neuromorphic Engine With Timing-Encoded Power-of-Two Supervised Learning**|Haihang Xia et.al.|[2606.06159v3](http://arxiv.org/abs/2606.06159v3)|null|\n"
   }
 }
