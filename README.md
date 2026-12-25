@@ -1,4 +1,4 @@
-## Updated on 2026.12.24
+## Updated on 2026.12.25
 
 <details>
   <summary>Table of Contents</summary>
@@ -35,7 +35,7 @@
 |**2026-06-25**|**One-shot prediction of noise-induced bifurcations with reservoir computing**|Nozomi Akashi et.al.|[2606.26727v1](http://arxiv.org/abs/2606.26727v1)|null|
 |**2026-06-22**|**Hopf bifurcation and stochastic spiking in an antiferromagnetic FitzHugh--Nagumo normal form**|D. Maroulakos et.al.|[2606.23423v1](http://arxiv.org/abs/2606.23423v1)|null|
 |**2026-08-01**|**Spintronic Neuromorphic Hardware Using Domain Wall-Based Neurons and Quantized Synapses**|Sakshi Kiran Bandekar et.al.|[2605.22625v2](http://arxiv.org/abs/2605.22625v2)|null|
-|**2026-12-15**|**Remotely programming the weights of a spintronic neural network by a radiofrequency broadcast signal**|M. Menshawy et.al.|[2604.24561v6](http://arxiv.org/abs/2604.24561v6)|null|
+|**2026-12-23**|**Remotely programming the weights of a spintronic neural network by a radiofrequency broadcast signal**|M. Menshawy et.al.|[2604.24561v7](http://arxiv.org/abs/2604.24561v7)|null|
 |**2026-09-17**|**NeuroPDE+: A Scalable Neuromorphic PDE Accelerator Based on Spintronic and Ferroelectric Devices**|Siqing Fu et.al.|[2603.28042v3](http://arxiv.org/abs/2603.28042v3)|null|
 |**2026-03-04**|**Trainable Neuromorphic Spintronic Hardware Via Analog Finite-Difference Gradient Methods**|Catarina Pereira et.al.|[2603.03947v1](http://arxiv.org/abs/2603.03947v1)|null|
 |**2026-05-10**|**Non-Volatile Vortex MTJs with Opto-Electrical and Spin-Diode Nonlinearities as Multifunctional Neuromorphic Platforms**|Felix Oberbauer et.al.|[2603.02734v2](http://arxiv.org/abs/2603.02734v2)|null|
@@ -172,7 +172,7 @@
 |**2020-10-23**|**Recent Progress on Electrical Excitation and Manipulation of Spin-Waves in Spin Hall Nano-Oscillators**|Liyuan Li et.al.|[2006.09737v2](http://arxiv.org/abs/2006.09737v2)|null|
 |**2020-06-03**|**Giant voltage control of spin Hall nano-oscillator damping**|Himanshu Fulara et.al.|[2006.02151v1](http://arxiv.org/abs/2006.02151v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
 
 ## Spintronics - Circuit
 
@@ -305,7 +305,7 @@
 |**2020-08-23**|**Picosecond Spin Orbit Torque Switching**|Kaushalya Jhuria et.al.|[1912.01377v4](http://arxiv.org/abs/1912.01377v4)|null|
 |**2019-12-03**|**Spin-Orbit-Torque-based Devices, Circuits and Architectures**|Farshad Moradi et.al.|[1912.01347v1](http://arxiv.org/abs/1912.01347v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
 
 ## Neuromorphics - Spin diode
 
@@ -317,7 +317,7 @@
 |**2023-01-27**|**A semi-analytical model to simulate the spin-diode effect and accelerate its use in neuromorphic computing**|Chloé Chopin et.al.|[2301.11980v1](http://arxiv.org/abs/2301.11980v1)|null|
 |**2023-01-10**|**Compensation of anisotropy in spin-Hall devices for neuromorphic applications**|Pankaj Sethi et.al.|[2301.03794v1](http://arxiv.org/abs/2301.03794v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
 
 ## Neuromorphics - Online Learning
 
@@ -385,7 +385,7 @@
 |**2017-07-30**|**An Online Learning Algorithm for Neuromorphic Hardware Implementation**|Chetan Singh Thakur et.al.|[1505.02495v2](http://arxiv.org/abs/1505.02495v2)|null|
 |**2013-04-26**|**Synthesis of neural networks for spatio-temporal spike pattern recognition and processing**|J. Tapson et.al.|[1304.7118v1](http://arxiv.org/abs/1304.7118v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
 
 ## Spintronics - RF
 
@@ -396,7 +396,7 @@
 |**2026-11-11**|**Directed Domain Wall Motion by Radio-Frequency Currents**|Lukas Fischer et.al.|[2611.15305v1](http://arxiv.org/abs/2611.15305v1)|null|
 |**2026-11-09**|**Optically modulated field-dependent electrical response in a non-collinear antiferromagnet/ferromagnet heterostructure**|Adrielson Dias et.al.|[2611.13351v1](http://arxiv.org/abs/2611.13351v1)|null|
 |**2026-07-04**|**Spin-orbit torque-driven synthetic antiferromagnetic oscillator**|P. K. Rout et.al.|[2607.03708v1](http://arxiv.org/abs/2607.03708v1)|null|
-|**2026-12-15**|**Remotely programming the weights of a spintronic neural network by a radiofrequency broadcast signal**|M. Menshawy et.al.|[2604.24561v6](http://arxiv.org/abs/2604.24561v6)|null|
+|**2026-12-23**|**Remotely programming the weights of a spintronic neural network by a radiofrequency broadcast signal**|M. Menshawy et.al.|[2604.24561v7](http://arxiv.org/abs/2604.24561v7)|null|
 |**2026-05-10**|**Non-Volatile Vortex MTJs with Opto-Electrical and Spin-Diode Nonlinearities as Multifunctional Neuromorphic Platforms**|Felix Oberbauer et.al.|[2603.02734v2](http://arxiv.org/abs/2603.02734v2)|null|
 |**2026-02-03**|**Origin of mixed anisotropy in crystalline Permalloy and amorphous Cobalt thin films individually deposited on Si substrate**|Kirti Kirti et.al.|[2602.03804v1](http://arxiv.org/abs/2602.03804v1)|null|
 |**2025-12-16**|**Topological-Insulator and Spintronic Boundary Electrodynamics for MRI RF Coils: A Theoretical Framework for Loss, Noise, and Reciprocity**|Zoran Milosavljevic et.al.|[2512.17949v1](http://arxiv.org/abs/2512.17949v1)|null|
@@ -440,7 +440,7 @@
 |**2012-08-09**|**Disorder-free sputtering method on graphene**|Xue Peng Qiu et.al.|[1208.1835v1](http://arxiv.org/abs/1208.1835v1)|null|
 |**2012-05-21**|**Manipulating dipolar and spin-exchange interactions in spin-1 Bose-Einstein condensates**|Bo-Yuan Ning et.al.|[1201.1779v3](http://arxiv.org/abs/1201.1779v3)|null|
 
-<p align=right>(<a href=#Updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
 
 ## Neuromorphics - FPGA
 
@@ -573,5 +573,5 @@
 |**2013-04-02**|**Event management for large scale event-driven digital hardware spiking neural networks**|Louis-Charles Caron et.al.|[1304.0640v1](http://arxiv.org/abs/1304.0640v1)|null|
 |**2012-12-16**|**Biologically Inspired Spiking Neurons : Piecewise Linear Models and Digital Implementation**|Hamid Soleimani et.al.|[1212.3765v1](http://arxiv.org/abs/1212.3765v1)|null|
 
-<p align=right>(<a href=#Updated-on-20261224>back to top</a>)</p>
+<p align=right>(<a href=#Updated-on-20261225>back to top</a>)</p>
 
